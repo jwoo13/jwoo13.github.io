@@ -99,7 +99,8 @@ dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh}.doc{padding:
 dialog:focus-visible{outline:none}
 dd a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){dl{grid-template-columns:1fr}}
-.who img{display:block;width:240px;height:auto}@media(max-width:900px){.who{margin-bottom:28px}}@media(max-width:640px){.who img{width:180px}}
+.who{width:max-content;justify-self:start}.who img{display:block;width:0;min-width:calc(100% - 6px);margin-left:3px;height:auto}@media(max-width:900px){.who{margin-bottom:28px}}
+@media(max-width:640px){.who img{min-width:calc(100% - 4px);margin-left:2px}}
 </style></head>
 <body id="top"><!-- Icon sources: Devicon (https://github.com/devicons/devicon), Simple Icons (https://github.com/simple-icons/simple-icons) and SVG Logos (https://github.com/gilbarbara/logos). Trademarks belong to their respective owners.
 The MIT License (MIT)
